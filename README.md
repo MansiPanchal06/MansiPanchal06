@@ -162,14 +162,6 @@
 
 # 📫 Let's Connect
 
-I'm always open to discussing
-
-- Java Development
-- Spring Boot
-- Full Stack Development
-- Open Source
-- Placement Preparation
-
 📧 **Email:** mansipanchall0606@gmail.com
 
 💼 **LinkedIn:** https://www.linkedin.com/in/mansipanchal0606/
