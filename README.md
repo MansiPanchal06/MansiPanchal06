@@ -179,11 +179,9 @@ I'm always open to discussing
 - Open Source
 - Placement Preparation
 
-📧 **Email:** yourmail@gmail.com
+📧 **Email:** mansipanchall0606@gmail.com
 
-💼 **LinkedIn:** YOUR_LINKEDIN
-
-🌐 **Portfolio:** YOUR_PORTFOLIO
+💼 **LinkedIn:** https://www.linkedin.com/in/mansipanchal0606/
 
 ---
 
